@@ -1,0 +1,29 @@
+{
+  "protocol": "NOAA APT (Automatic Picture Transmission) \u2014 ITU / NOAA KLM Specification",
+  "carrier_doppler_drift_hz_per_sec": -19.52,
+  "rf_99pct_occupied_bw_khz": 70.95,
+  "am_subcarrier_hz": 2400.88,
+  "dual_sync_ab_correlation_r": 0.9432,
+  "frame_lock_pixel_offset": 735,
+  "complete_scanlines_decommutated": 7,
+  "channel_a_visible_mean_luma": 67.78,
+  "channel_b_infrared_mean_luma": 161.55,
+  "telemetry_wedge_a_levels": [
+    45.3,
+    46.0,
+    44.9,
+    45.3,
+    46.2,
+    45.8,
+    44.8
+  ],
+  "telemetry_wedge_b_levels": [
+    44.7,
+    45.6,
+    47.3,
+    45.2,
+    45.4,
+    44.8,
+    45.1
+  ]
+}
