@@ -15,3 +15,6 @@ An end-to-end **17-Stage Signal Intelligence & Satellite Imagery Forensics Pipel
 ## Deep Radiometric Calibration & Orbital Geophysical Reconstruction
 ![Deep Radiometric Dashboard](results/noaa_apt_deep_radiometric_dashboard.png)
 ![Orbital Geophysical Dashboard](results/noaa_apt_orbital_geophysical_dashboard.png)
+
+## Final Deskewed Line-by-Line & Cross-Sensor AVHRR Physics Ledger
+![Final Line-by-Line Dashboard](results/noaa_apt_final_line_by_line_dashboard.png)

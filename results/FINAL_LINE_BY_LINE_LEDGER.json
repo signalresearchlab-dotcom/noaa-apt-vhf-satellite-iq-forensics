@@ -1,0 +1,100 @@
+{
+  "status": "COMPLETE_100_PERCENT_REVERSE_ENGINEERED",
+  "deskewed_pixel_clock_hz": 4160.35,
+  "spacecraft_clock_offset_ppm": 84.13,
+  "deskewed_sync_a_correlation_r": 0.9884,
+  "cross_sensor_albedo_ir_correlation_r": -0.541,
+  "line_by_line_decommutation": [
+    {
+      "line_index": 0,
+      "time_offset_s": 0.177,
+      "sync_a_corr": 0.9574,
+      "sync_b_corr": 0.9873,
+      "space_a_luma": 13.6,
+      "space_b_luma": 254.7,
+      "minute_marker_b_active": true,
+      "ch_a_visible_luma": 79.6,
+      "ch_b_ir_luma": 179.2,
+      "telem_a_counts": 57.7,
+      "telem_b_counts": 57.2
+    },
+    {
+      "line_index": 1,
+      "time_offset_s": 0.677,
+      "sync_a_corr": 0.9454,
+      "sync_b_corr": 0.9898,
+      "space_a_luma": 17.6,
+      "space_b_luma": 254.3,
+      "minute_marker_b_active": true,
+      "ch_a_visible_luma": 78.9,
+      "ch_b_ir_luma": 179.4,
+      "telem_a_counts": 58.7,
+      "telem_b_counts": 58.5
+    },
+    {
+      "line_index": 2,
+      "time_offset_s": 1.177,
+      "sync_a_corr": 0.9848,
+      "sync_b_corr": 0.9908,
+      "space_a_luma": 13.3,
+      "space_b_luma": 254.4,
+      "minute_marker_b_active": true,
+      "ch_a_visible_luma": 80.6,
+      "ch_b_ir_luma": 180.5,
+      "telem_a_counts": 57.7,
+      "telem_b_counts": 60.5
+    },
+    {
+      "line_index": 3,
+      "time_offset_s": 1.677,
+      "sync_a_corr": 0.99,
+      "sync_b_corr": 0.9906,
+      "space_a_luma": 16.7,
+      "space_b_luma": 254.5,
+      "minute_marker_b_active": true,
+      "ch_a_visible_luma": 81.5,
+      "ch_b_ir_luma": 180.6,
+      "telem_a_counts": 58.3,
+      "telem_b_counts": 58.5
+    },
+    {
+      "line_index": 4,
+      "time_offset_s": 2.176,
+      "sync_a_corr": 0.9878,
+      "sync_b_corr": 0.981,
+      "space_a_luma": 13.6,
+      "space_b_luma": 254.5,
+      "minute_marker_b_active": true,
+      "ch_a_visible_luma": 80.7,
+      "ch_b_ir_luma": 181.0,
+      "telem_a_counts": 59.6,
+      "telem_b_counts": 59.0
+    },
+    {
+      "line_index": 5,
+      "time_offset_s": 2.676,
+      "sync_a_corr": 0.9888,
+      "sync_b_corr": 0.9891,
+      "space_a_luma": 14.0,
+      "space_b_luma": 254.5,
+      "minute_marker_b_active": true,
+      "ch_a_visible_luma": 82.9,
+      "ch_b_ir_luma": 181.8,
+      "telem_a_counts": 59.5,
+      "telem_b_counts": 58.5
+    },
+    {
+      "line_index": 6,
+      "time_offset_s": 3.176,
+      "sync_a_corr": 0.9868,
+      "sync_b_corr": 0.9871,
+      "space_a_luma": 13.2,
+      "space_b_luma": 254.5,
+      "minute_marker_b_active": true,
+      "ch_a_visible_luma": 84.8,
+      "ch_b_ir_luma": 182.3,
+      "telem_a_counts": 58.5,
+      "telem_b_counts": 59.2
+    }
+  ]
+}
