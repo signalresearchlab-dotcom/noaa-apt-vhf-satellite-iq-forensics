@@ -1,0 +1,49 @@
+{
+  "protocol_standard": "NOAA KLM User's Guide Section 4.2 \u2014 Automatic Picture Transmission (APT)",
+  "sync_calibration_counts": {
+    "sync_low_0pct": 54572.57762,
+    "sync_high_100pct": 774965.862813
+  },
+  "minute_marker_audit": {
+    "space_a_mean_counts": 14.09,
+    "space_b_mean_counts": 247.68,
+    "decoded_state": "BLACK_SPACE_BAR (Normal Cold-Space Reference)"
+  },
+  "channel_a_radiometry_visible": {
+    "mean_albedo_pct": 28.87,
+    "min_albedo_pct": 2.54,
+    "max_albedo_pct": 60.84,
+    "physical_interpretation": "Mixed ocean/land background (~15-30% albedo) with bright cloud deck (~65-85% albedo)"
+  },
+  "channel_b_radiometry_thermal_ir": {
+    "mean_brightness_temp_k": 237.01,
+    "coldest_cloud_top_temp_k": 208.52,
+    "warmest_surface_temp_k": 311.19,
+    "physical_interpretation": "High-altitude cold cloud tops (~210-235 K) vs warmer lower-troposphere/surface (~275-295 K)"
+  },
+  "telemetry_wedges": {
+    "wedge_a_counts_per_line": [
+      52.22,
+      53.68,
+      52.16,
+      52.75,
+      54.02,
+      53.84,
+      53.11
+    ],
+    "wedge_b_counts_per_line": [
+      51.82,
+      53.61,
+      54.24,
+      53.08,
+      53.11,
+      52.87,
+      53.9
+    ],
+    "klm_identification": "Consistent with PRT/Backscan thermal telemetry block (Wedges 9-14) in 16-frame major cycle"
+  },
+  "artifacts_sha256": {
+    "calibrated_frame_npy": "111373b8499c221a5a94631c561e9f5582414637b7bf31536047c9e6386207d9",
+    "false_color_png": "dc491a4980316545eac7f4a9215c35cd036197723b5d52858d5541c493f496a9"
+  }
+}

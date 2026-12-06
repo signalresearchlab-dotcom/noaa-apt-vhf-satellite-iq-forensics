@@ -4,3 +4,6 @@ An end-to-end **17-Stage Signal Intelligence & Satellite Imagery Forensics Pipel
 
 ## Real-Capture NOAA APT Decommutation & Telemetry Dashboard
 ![NOAA APT Dashboard](results/noaa_apt_complete_decommutation_dashboard.png)
+
+## Deep NOAA KLM Radiometric & Telemetry Wedge Forensics (`Minute-Marker & Brightness Temp`)
+![Deep Radiometric Dashboard](results/noaa_apt_deep_radiometric_dashboard.png)
