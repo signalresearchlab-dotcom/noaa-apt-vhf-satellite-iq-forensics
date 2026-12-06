@@ -18,3 +18,6 @@ An end-to-end **17-Stage Signal Intelligence & Satellite Imagery Forensics Pipel
 
 ## Final Deskewed Line-by-Line & Cross-Sensor AVHRR Physics Ledger
 ![Final Line-by-Line Dashboard](results/noaa_apt_final_line_by_line_dashboard.png)
+
+## Spacecraft Transmitter & Receiver Channel Hardware Forensics
+![Spacecraft Hardware Forensics](results/noaa_apt_spacecraft_hardware_forensics.png)

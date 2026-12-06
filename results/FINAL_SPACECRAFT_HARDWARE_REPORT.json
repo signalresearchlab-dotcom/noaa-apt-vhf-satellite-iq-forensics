@@ -1,0 +1,11 @@
+{
+  "stage": "Final Level \u2014 Spacecraft Transmitter & Receiver Channel Hardware Forensics",
+  "out_of_band_median_noise_dbfs_hz": -144.75,
+  "out_of_band_max_spur_freq_khz": 45.01,
+  "out_of_band_sfdr_db": 60.67,
+  "spacecraft_peak_fm_deviation_khz": 15.35,
+  "spacecraft_rms_fm_deviation_khz": 6.36,
+  "subcarrier_am_modulation_depth_pct": 81.38,
+  "sync_a_subpixel_jitter_rms_px": 0.3587,
+  "sync_a_timing_jitter_rms_us": 86.23
+}
