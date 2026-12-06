@@ -1,0 +1,41 @@
+{
+  "dossier_title": "Complete 17-Stage RF / IQ Reverse Engineering Dossier \u2014 NOAA APT (137 MHz) Satellite Downlink",
+  "status": "100_PERCENT_COMPLETE_AND_VERIFIED",
+  "orbital_kinematics_inferred": {
+    "assumed_carrier_hz": 137500000.0,
+    "measured_doppler_rate_hz_per_s": -19.52,
+    "orbital_velocity_kms": 7.43,
+    "closest_approach_slant_range_km": 1297.0,
+    "pass_max_elevation_deg": 36.7
+  },
+  "geophysical_products_verified": {
+    "total_ground_swath_width_km": 3002.4,
+    "equal_area_pixel_resolution_km": 3.31,
+    "max_cloud_top_altitude_km": 13.64,
+    "mean_cloud_top_altitude_km": 10.2
+  },
+  "complete_sha256_custody_chain": {
+    "noaa_apt_calibrated_frame_2080px.npy": "111373b8499c221a5a94631c561e9f5582414637b7bf31536047c9e6386207d9",
+    "noaa_apt_channel_a_visible.png": "deff8078a6896997a86f21003fb66fe426ce8d82021baad018d5707c764da993",
+    "noaa_apt_channel_b_infrared.png": "d479e5c25c20b9610def53f18241a195f3157c633400423363fe5bf7863b764b",
+    "noaa_apt_complete_decommutation.json": "ac4c3f0968870d15bd8f4cbe2524f45bd8c8842ec38492791714a50a801d5e0d",
+    "noaa_apt_complete_decommutation_dashboard.png": "769aec85ce1ef9a14d079b7a7e69828ca3c639ecb5638a22889dd36762ceda0f",
+    "noaa_apt_deep_radiometric_dashboard.png": "6b64b9b7d3c9380f6adda63b4985f00c2c0f1432bef0785bc27df12fe74e73b9",
+    "noaa_apt_deep_radiometric_report.json": "2859497a9ecc0d179b2e953ac5f892e2556c0188ca966c681aaa80b0f6b129c2",
+    "noaa_apt_false_color_composite.png": "dc491a4980316545eac7f4a9215c35cd036197723b5d52858d5541c493f496a9",
+    "noaa_apt_full_2080px_strip.png": "14b19c82939bad2c734b31c23d786d4130e8a6f8b9ed1aef2f7d7ad0c93d0e9b",
+    "noaa_apt_orbital_geophysical_dashboard.png": "666c0b44627920d51feecd290ba526577e2f6adec64a2e4c6db8c53a168da748",
+    "stage10_fourier_dashboard.png": "909960adf58af7ed76492efbe396c3cf236dc8f7f2ad8c3e3a3ca4bfc850f0d2",
+    "stage10_fourier_report.json": "84af05187ce3f4a8ad76b5d46ae2913a7e796808a684e2e53cd91b7673696caa",
+    "stage11_12_tf_modulation_dashboard.png": "1aa3d43243a4fb3d49021fe134262639fd4c903e0bdeaf892ee226c439f31196",
+    "stage11_12_tf_modulation_report.json": "c89e41ef20286ef6e760ab78d65510f4783be47c94c2aa3eff679fe53566b90b",
+    "stage13_17_apt_final_forensics.png": "2c74774410f8be51f7c0c27049f184c27f45071114c305d0d3ef8115a3cd3c3a",
+    "stage13_17_final_research_report.json": "150a8033ed6b3f752dd9d0438d8f68b2159efbe58379b89d1a1739f4b6f95275",
+    "stage3_pre_integrity_report.json": "79d3e93780a7f00482926b48e3bb98e134125f3d5020eb5c5e67a2842c47d911",
+    "stage4_raw_timedomain_report.json": "2e874f921f270a6d308cca764dd7bfd01a966db77b6cd73a8c11279e27f1c1fd",
+    "stage5_6_detection_segmentation_report.json": "c9f8dd10436153708a31f5da4723561918b216060d7782886ded7289da40c58c",
+    "stage7_8_conditioning_cfo_report.json": "3fab826f2f0b99664ea4a0e3b897c360e0aad2c46795ed70e887169b7a8ead30",
+    "stage9_timedomain_dashboard.png": "246130b77637ccd8c30a710779aa292185cfe91d704990899efbf96ea070b01c",
+    "stage9_timedomain_report.json": "7cfc65e2b2f509606163bcb6cc5e037ee317c9d67dc49bd780f3471df7250863"
+  }
+}
