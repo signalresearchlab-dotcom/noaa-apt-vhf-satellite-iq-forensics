@@ -21,3 +21,11 @@ An end-to-end **17-Stage Signal Intelligence & Satellite Imagery Forensics Pipel
 
 ## Spacecraft Transmitter & Receiver Channel Hardware Forensics
 ![Spacecraft Hardware Forensics](results/noaa_apt_spacecraft_hardware_forensics.png)
+
+---
+
+## Author & License
+
+- **Author:** Shahnawaz Khurram — Principal RF & DSP Engineer
+- **Organization:** [Signal Research Lab](https://github.io)
+- **License:** MIT License (`Copyright (c) 2026 Shahnawaz Khurram — Signal Research Lab`)
